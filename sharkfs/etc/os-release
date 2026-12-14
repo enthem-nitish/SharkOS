@@ -1,0 +1,12 @@
+PRETTY_NAME="SharkOS GNU/Linux Rolling"
+NAME="SharkOS GNU/Linux"
+VERSION_ID="2026.4"
+VERSION="2026.4"
+VERSION_CODENAME=hammerhead
+ID=sharkos
+ID_LIKE=debian
+HOME_URL="https://www.sharkos.org/"
+SUPPORT_URL="https://forums.sharkos.org/"
+BUG_REPORT_URL="https://bugs.sharkos.org/"
+ANSI_COLOR="1;34"
+BUILD_ID="undoing"

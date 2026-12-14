@@ -1,0 +1,12 @@
+2026-12-04 09:00:01 INFO  service started
+2026-12-04 09:00:03 INFO  listening on 0.0.0.0:8080
+2026-12-04 09:12:44 WARN  slow query took 2.3s
+2026-12-04 09:13:02 ERROR database connection refused
+2026-12-04 09:13:05 INFO  retrying connection
+2026-12-04 09:13:07 INFO  database connected
+2026-12-04 10:01:19 ERROR failed login for user admin from 10.0.0.66
+2026-12-04 10:01:21 ERROR failed login for user admin from 10.0.0.66
+2026-12-04 10:01:23 WARN  account admin temporarily locked
+2026-12-04 11:30:00 INFO  backup completed
+2026-12-04 12:45:10 error disk usage at 91%
+2026-12-04 13:00:00 INFO  health check ok

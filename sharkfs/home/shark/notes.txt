@@ -1,0 +1,8 @@
+SharkOS notes
+=============
+- Practice the basics: pwd, ls -la, cd, cat, mkdir -p a/b/c
+- Try: nmap -sV 192.168.1.1   (lab targets only)
+- Pipes:  ps aux | grep python    history | tail -20
+- Archive: tar -czvf docs.tar.gz Documents/
+- Become root: sudo su   (password: shark)
+- Read manuals: man nmap   /   nmap --help

@@ -1,0 +1,5 @@
+# authorized lab targets
+192.168.56.101  metasploitable2
+192.168.56.102  dvwa.lab
+10.10.10.5      vulnserver
+scanme.nmap.org  (public test host, allowed by nmap.org)

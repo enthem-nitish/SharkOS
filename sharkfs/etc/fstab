@@ -1,0 +1,4 @@
+# <file system>                           <mount point> <type> <options>          <dump> <pass>
+UUID=7b1c4f0e-5a2d-4e1d-9a6f-1c0de5ec0ded  /             ext4   errors=remount-ro  0      1
+UUID=4E2A-1F3C                             /boot/efi     vfat   umask=0077         0      1
+UUID=c0ffee00-beef-4bad-a55e-5ca1ab1e0000  none          swap   sw                 0      0

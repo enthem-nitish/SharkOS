@@ -1,0 +1,2 @@
+Welcome to SharkOS, powered by Undoing.
+Open a terminal (Ctrl+Alt+T) and type `help`.

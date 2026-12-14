@@ -1,0 +1,3 @@
+# See https://www.sharkos.org/docs/general-use/sharkos-linux-sources-list/
+deb http://http.sharkos.org/sharkos sharkos-rolling main contrib non-free non-free-firmware
+# deb-src http://http.sharkos.org/sharkos sharkos-rolling main contrib non-free non-free-firmware

@@ -1,0 +1,5 @@
+[x] install SharkOS
+[ ] learn 150 linux commands
+[ ] finish lab report
+[ ] practice nmap scans
+[ ] root the CTF box
