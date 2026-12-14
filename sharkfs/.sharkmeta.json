@@ -1,0 +1,20 @@
+{
+ "/home/shark/scripts/hello.sh": {
+  "mode": 493
+ },
+ "/home/shark/scripts/recon.sh": {
+  "mode": 493
+ },
+ "/home/shark/scripts/sysinfo.sh": {
+  "mode": 493
+ },
+ "/home/shark/tools/exploit.py": {
+  "mode": 493
+ },
+ "/home/shark/.ssh": {
+  "mode": 448
+ },
+ "/home/shark/scripts/backup.sh": {
+  "mode": 493
+ }
+}
