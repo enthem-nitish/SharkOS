@@ -1,0 +1,6 @@
+Dec 04 08:23:36 shark kernel: [    1.337000] e1000: eth0 NIC Link is Up 1000 Mbps Full Duplex, Flow Control: RX
+Dec 04 09:25:44 shark kernel: [  842.112003] audit: type=1400 apparmor="STATUS" operation="profile_load"
+Dec 04 10:58:23 shark kernel: [    1.337000] e1000: eth0 NIC Link is Up 1000 Mbps Full Duplex, Flow Control: RX
+Dec 04 11:25:25 shark kernel: [  842.112003] audit: type=1400 apparmor="STATUS" operation="profile_load"
+Dec 04 11:42:01 shark kernel: [    1.337000] e1000: eth0 NIC Link is Up 1000 Mbps Full Duplex, Flow Control: RX
+Dec 04 12:58:58 shark kernel: [  842.112003] audit: type=1400 apparmor="STATUS" operation="profile_load"

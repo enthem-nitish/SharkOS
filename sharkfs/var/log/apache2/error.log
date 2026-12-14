@@ -1,0 +1,2 @@
+[Wed Dec 04 09:12:01.123 2026] [mpm_event:notice] [pid 1203:tid 1203] AH00489: Apache/2.4.62 (Debian) configured -- resuming normal operations
+[Wed Dec 04 10:01:19.441 2026] [php:error] [pid 1311] [client 10.0.0.66:51234] PHP Warning: mysqli_connect(): (HY000/2002)
